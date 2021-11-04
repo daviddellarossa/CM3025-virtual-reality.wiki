@@ -11,16 +11,36 @@ There is a coloured glass in front of your eyes and a sensor of movement that de
 You see the colour pattern highlighted on the screen, which you mimic, swiping your hand in front of the screen.
 The sensor detects your hand and, if it matches, you score.
 
-Pros:
-Fancy, led-based colourful wearable that resemble an XR headset like Microsoft Hololens
-Two devices can communicate with each other via infrared, in a local multiplayer game.
-
-Cons:
-Not a XR-based game as the shape would suggest
-Simon Air already had motion detection
+Considerations:
+* Fancy, led-based colourful wearable that resemble an XR headset like Microsoft Hololens
+* Two devices can communicate with each other via infrared, in a local multiplayer game.
+* Not a XR-based game as the shape would suggest
+* Simon Air already had motion detection
 
 
 # Simon DJ
-[Simon DJ video game](https://jangames.itch.io/simon-dj)
+![Simon DJ video game](https://github.com/daviddellarossa/CM3025-virtual-reality/blob/main/wiki-resources/images/Simon%20DJ%20videogame.png)
+
+### What is this game about?
+
+Considerations
+* TODO
+
+
+# Simon Says VR game
+
+[University project made by James Requa](https://github.com/daviddellarossa/CM3025-virtual-reality/blob/main)
+
+![Simon says VR](https://github.com/daviddellarossa/CM3025-virtual-reality/blob/main/wiki-resources/images/Simon%20Says%20VR.png?raw=true)
+
+This is a mobile VR version of Simon Says game for Google Cardboard.
+It presents a sequence of rooms in a dungeon.
+Each room has a number of orbs aligned in front of the player. These orbs light up in a certain order.
+The player has to click on the orbs following the same sequence.
+When she succeeds, she is transported in the next room.
+
+Considerations
+* TODO
+
 
 
