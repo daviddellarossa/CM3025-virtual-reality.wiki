@@ -29,7 +29,7 @@ Considerations
 
 # Simon Says VR game
 
-[University project made by James Requa](https://github.com/daviddellarossa/CM3025-virtual-reality/blob/main)
+[University project made by James Requa](https://medium.com/@jamesrequa/vr-game-simon-says-puzzler-dba1fddc8aea)
 
 ![Simon says VR](https://github.com/daviddellarossa/CM3025-virtual-reality/blob/main/wiki-resources/images/Simon%20Says%20VR.png?raw=true)
 
