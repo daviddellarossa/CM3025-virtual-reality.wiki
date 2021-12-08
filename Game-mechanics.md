@@ -4,7 +4,7 @@ The user stands in front of a console, with a set of buttons.
 The game requires that the user presses these button in a proposed sequence.
 The buttons can be pressed using the whole hand or, in the case of Valve Index, where the controller reads the position of each finger, with a single finger.
 
-# Rules
+# Rules and procedures
 The user is in a room, with a number of panels on the walls. This panels will be switched on and of and emit a sound, in a sequence which becomes more and more long and complex.
 
 The user has a console at hand, with a button configuration identical to the panels on the wall, and has to reproduce the sequence proposed on the panels, on the console.
