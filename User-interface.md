@@ -20,6 +20,10 @@ I’ve chosen a square waveform because it is rich of harmonics, therefore easie
 All sounds have been created by me in Audacity.
 
 # Game art
-_(Intended style)_
+I’m thinking of a futuristic visual style for the game.
+
+VR is a relatively new technology, projected towards the future and I would like to give my game such a style.
+
+I will make use of some 3D models and materials from the Valve Index SDK and/or from the Unity Asset Store, however, at the time of writing, I haven’t yet decided exactly which one.
 
 # Help system
