@@ -12,12 +12,13 @@ The more the player advances in the game, the more complex the sequences to repr
 
 # Target audience
 
-## Target 1: 
-The player loves puzzle games and memory games.
+## Persona 1: Rick
+Passionate of Virtual Reality. He thinks that everything looks better in VR, thanks to the level of immersion and the ability to create any possible world. He likes all types of ability games, puzzle games, memory games. These type of games, in VR are even better and enjoyable.
 
-## Target 2:
-The player wants to train her ability to recognise notes, chords and arpeggios.
-She is potentially a student of music or some musical instruments.
+## Persona 2: Rachel
+She is a musician and she loves computers and technology. 
+She is very attracted by VR. 
+She is always looking for the best tool to practice ear-training, to train her ability to recognise notes, chords and arpeggios, and hopes to find one in VR. The full immersion provided by VR would improve her concentration.
 
 # Background
 
